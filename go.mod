@@ -5,7 +5,7 @@ go 1.23
 require (
 	github.com/cloudwego/hertz v0.10.3
 	github.com/cloudwego/hertz/cmd/hz v0.9.7
-	github.com/sirupsen/logrus v1.9.3
+	github.com/sirupsen/logrus v1.9.4
 	google.golang.org/protobuf v1.36.10
 	gopkg.in/yaml.v2 v2.4.0
 )
